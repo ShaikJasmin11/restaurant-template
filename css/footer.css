@@ -1,0 +1,382 @@
+/* ==========================
+        FAQ
+========================== */
+
+.faq{
+
+    background:#161616;
+
+}
+
+.faq-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    background:var(--card);
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    padding:25px;
+
+    background:none;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+}
+
+.faq-question span{
+
+    color:var(--primary);
+
+    font-size:1.5rem;
+
+}
+
+.faq-answer{
+
+max-height:0;
+
+overflow:hidden;
+
+padding:0 25px;
+
+transition:max-height .35s ease,padding .35s ease;
+
+}
+
+.faq-item.active .faq-answer{
+
+max-height:180px;
+
+padding:0 25px 25px;
+
+}
+
+.faq-answer p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+     RESERVATION CTA
+========================== */
+
+.reservation-cta{
+
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("../assets/images/reservation-bg.jpg") center/cover;
+
+    text-align:center;
+
+}
+
+.reservation-cta h2{
+
+    font-size:3rem;
+
+}
+
+.reservation-cta p{
+
+    margin:20px 0 35px;
+
+    color:#ddd;
+
+}
+
+/* ==========================
+        CONTACT
+========================== */
+
+.contact-home{
+
+    background:#141414;
+
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.contact-grid div{
+
+    background:var(--card);
+
+    padding:35px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+}
+
+.contact-grid h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.contact-grid p{
+
+    color:var(--gray);
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+footer{
+
+    background:#0b0b0b;
+
+    padding-top:80px;
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    gap:50px;
+
+    padding-bottom:50px;
+
+}
+
+.footer-grid h3{
+
+    margin-bottom:20px;
+
+    color:var(--primary);
+
+}
+
+.footer-grid p{
+
+    color:var(--gray);
+
+}
+
+.footer-grid li{
+
+    margin-bottom:12px;
+
+}
+
+.footer-grid li:hover{
+
+    color:var(--primary);
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:var(--card);
+
+    display:grid;
+
+    place-items:center;
+
+    transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+    background:var(--primary);
+
+}
+
+.copyright{
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+    padding:25px;
+
+    color:#888;
+
+}
+
+/* ==========================
+      FLOATING BUTTONS
+========================== */
+
+.scroll-top{
+
+position:fixed;
+
+right:25px;
+
+bottom:95px;
+
+width:55px;
+
+height:55px;
+
+display:grid;
+
+place-items:center;
+
+opacity:0;
+
+visibility:hidden;
+
+transform:translateY(25px);
+
+transition:.35s ease;
+
+}
+
+.scroll-top.show{
+
+opacity:1;
+
+visibility:visible;
+
+transform:translateY(0);
+
+}
+
+.scroll-top:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    color:white;
+
+    display:grid;
+
+    place-items:center;
+
+    font-size:28px;
+
+    z-index:999;
+
+    transition:.35s;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================
+      FOOTER LINKS
+========================== */
+
+.footer-links{
+
+    list-style:none;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.footer-links li{
+
+    margin:0;
+
+}
+
+.footer-links a{
+
+    color:var(--gray);
+
+    text-decoration:none;
+
+    transition:.3s ease;
+
+}
+
+.footer-links a:hover{
+
+    color:var(--primary);
+
+    padding-left:8px;
+
+}

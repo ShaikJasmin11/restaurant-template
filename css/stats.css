@@ -1,0 +1,57 @@
+/* ==========================
+        STATISTICS
+========================== */
+
+.stats{
+
+    background:#101010;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.stat-card{
+
+    background:var(--card);
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    background:#262626;
+
+}
+
+.stat-card h2{
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+}
+
+.stat-card p{
+
+    margin-top:10px;
+
+    color:var(--gray);
+
+}

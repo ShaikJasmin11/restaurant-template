@@ -1,0 +1,297 @@
+/* ==========================
+     FEATURED DISHES
+========================== */
+
+.featured-dishes{
+
+    background:#141414;
+
+}
+
+.dish-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.dish-card{
+
+    background:var(--card);
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+}
+
+.dish-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.dish-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.dish-image img{
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.dish-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.badge{
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    font-size:.8rem;
+
+}
+
+.dish-content{
+
+    padding:25px;
+
+}
+
+.category{
+
+    color:var(--primary);
+
+    font-size:.9rem;
+
+}
+
+.dish-content h3{
+
+    margin:12px 0;
+
+}
+
+.dish-content p{
+
+    color:var(--gray);
+
+}
+
+.dish-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:25px;
+
+}
+
+.btn-small{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.btn-small:hover{
+
+    background:var(--primary-dark);
+
+}
+
+/* ==========================
+      CHEF SECTION
+========================== */
+
+.chef-section{
+
+    background:#101010;
+
+}
+
+.chef-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.chef-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.chef-image img{
+
+    border-radius:20px;
+
+    transition:.6s;
+
+    box-shadow:var(--shadow);
+
+}
+
+.chef-image:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.chef-content span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.chef-content h2{
+
+    font-size:2.8rem;
+
+    margin:20px 0;
+
+}
+
+.chef-content p{
+
+    color:var(--gray);
+
+    margin-bottom:20px;
+
+}
+
+.chef-content blockquote{
+
+    margin:30px 0;
+
+    padding:25px;
+
+    border-left:5px solid var(--primary);
+
+    background:rgba(255,255,255,.03);
+
+    font-style:italic;
+
+    color:#ddd;
+
+    border-radius:12px;
+
+}
+
+/* ==========================
+      SPECIAL OFFERS
+========================== */
+
+.offers{
+
+    background:#161616;
+
+}
+
+.offer-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.offer-card{
+
+    background:var(--card);
+
+    border-radius:18px;
+
+    padding:40px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.offer-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.offer-card i{
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.offer-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.offer-card p{
+
+    color:var(--gray);
+
+}

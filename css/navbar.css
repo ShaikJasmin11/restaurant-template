@@ -1,0 +1,240 @@
+/* ==========================
+        NAVBAR
+========================== */
+
+header{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+}
+
+.navbar{
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    transition:all .35s ease;
+
+}
+
+/*=========================
+    Navbar on Scroll
+=========================*/
+
+.navbar.scrolled{
+
+    background:rgba(8,8,8,.95);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+.navbar .container{
+
+    height:85px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    width:170px;
+
+}
+
+.nav-links{
+
+display:none;
+
+position:absolute;
+
+top:85px;
+
+left:0;
+
+width:100%;
+
+padding:35px;
+
+background:#111;
+
+flex-direction:column;
+
+text-align:center;
+
+gap:25px;
+
+animation:fadeDown .35s ease;
+
+}
+
+.nav-links.show{
+
+display:flex;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    left:0;
+
+    bottom:-8px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.active{
+
+    color:var(--primary);
+
+}
+
+.nav-right{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:center;
+
+}
+
+.theme-toggle{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.1);
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.theme-toggle:hover{
+
+    background:var(--primary);
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--primary);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--primary);
+
+}
+
+.hamburger{
+
+    display:none;
+
+    flex-direction:column;
+
+    gap:6px;
+
+    cursor:pointer;
+
+}
+
+.hamburger span{
+
+    width:28px;
+
+    height:3px;
+
+    background:white;
+
+}
+
+.navbar.scrolled{
+    background:rgba(0,0,0,.92);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}

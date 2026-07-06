@@ -1,0 +1,59 @@
+/* ==========================
+        GALLERY
+========================== */
+
+.gallery-preview{
+
+    background:#111;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.gallery-item{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.gallery-item img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.12);
+
+}
+
+.large{
+
+    grid-row:span 2;
+
+}
+
+.center-btn{
+
+    text-align:center;
+
+    margin-top:50px;
+
+}
